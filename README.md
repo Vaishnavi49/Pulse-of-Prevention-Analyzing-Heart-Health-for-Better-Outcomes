@@ -126,6 +126,7 @@ Pulse_of_Prevention_Heart_Health_EDA/
 ├── Pulse_of_Prevention_Heart_Health_EDA.ipynb
 ├── heart_health_cleaned.csv
 ├── heart_health_original.csv
+├── Effect of Combining Age, Cholesterol, and Blood Pressure.png
 ├── README.md
 
 
